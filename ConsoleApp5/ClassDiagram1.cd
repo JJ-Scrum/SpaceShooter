@@ -1,70 +1,70 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="ConsoleApp5.Torpedo">
-    <Position X="9.5" Y="3.25" Width="1.5" />
+    <Position X="10.75" Y="3.5" Width="1.75" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>IACAAACAAAAAAAAAAAgAggAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Torpedo.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Star" Collapsed="true">
-    <Position X="0.5" Y="0.5" Width="1.5" />
+  <Class Name="ConsoleApp5.Star">
+    <Position X="2.25" Y="1.75" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAAAQAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
       <FileName>Star.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.SpaceObject" Collapsed="true">
-    <Position X="2.5" Y="2" Width="1.5" />
+  <Class Name="ConsoleApp5.SpaceObject">
+    <Position X="4.25" Y="2.5" Width="2" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAIAAAgCQAIAAAAAAAAAAACAAYgAAAAAAYAA=</HashCode>
+      <HashCode>AAAAAACEAIAAggCQAAAAAAAAAAAAAGAAYgAAAAAAYAA=</HashCode>
       <FileName>SpaceObject.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Ship" Collapsed="true">
-    <Position X="0.5" Y="3.25" Width="1.5" />
+  <Class Name="ConsoleApp5.Ship">
+    <Position X="0.5" Y="3" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AQAAAAAAAAAAAAAAAAAAAAAAAAAEAAAABAAAgCAAAAg=</HashCode>
+      <HashCode>AQAAAAAAAAAAAAAAAAAAAAAAAAAEAAAABAAAwDAAAAg=</HashCode>
       <FileName>Ship.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.PowerUp" Collapsed="true">
-    <Position X="4.5" Y="3.25" Width="1.5" />
+  <Class Name="ConsoleApp5.PowerUp">
+    <Position X="6.5" Y="4.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>PowerUp.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Planet" Collapsed="true">
-    <Position X="2.5" Y="3.25" Width="1.5" />
+  <Class Name="ConsoleApp5.Planet">
+    <Position X="0.5" Y="6.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAACAAAAAAgAAAAAAAAAAA=</HashCode>
       <FileName>Planet.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Laser" Collapsed="true">
-    <Position X="11.25" Y="3.25" Width="1.5" />
+  <Class Name="ConsoleApp5.Laser">
+    <Position X="8.75" Y="1.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Laser.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="ConsoleApp5.Bullet">
-    <Position X="11.25" Y="1.75" Width="1.5" />
+    <Position X="8.75" Y="4" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>QAAAAEAAAAgAgAAAAAAAAAIAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Bullet.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Asteroid" Collapsed="true">
-    <Position X="4.5" Y="0.5" Width="1.5" />
+  <Class Name="ConsoleApp5.Asteroid">
+    <Position X="6.5" Y="0.5" Width="2" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>IACAAACAAAgAgAAEAAgAggIAAAAAAAAAAAAAAAgAAAA=</HashCode>
       <FileName>Asteroid.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="ConsoleApp5.Alien" Collapsed="true">
-    <Position X="2.5" Y="0.5" Width="1.5" />
+  <Class Name="ConsoleApp5.Alien">
+    <Position X="4.25" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Alien.cs</FileName>

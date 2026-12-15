@@ -11,12 +11,12 @@ namespace ConsoleApp5
     {
         private int planetType; // 0 = Blau (Erdähnlich), 1 = Orange (Venusähnlich), 2 = Rot (Marsähnlich)
 
-        public Planet(double x, double y, int type)
+        public Planet(double x, double y, int size, int type) : base(1,1,1) // TODO: WERTE ERSETZEN
         {
             X = x;
             Y = y;
             planetType = type;
-            size = 40;
+            Size = 60;
             vX = 0;
             vY = 0;
         }

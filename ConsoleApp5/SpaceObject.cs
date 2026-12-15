@@ -8,12 +8,20 @@ namespace ConsoleApp5
 {
     internal class SpaceObject
     {
-        // Vererbung: Alien, Asteroid, Planet, PowerUp, Ship, Star
-        protected double X, Y, vX, vY, size;
+        // Vererbung: Alien, Asteroid, Planet, PowerUp, Ship, Star, (Bullet)
+        protected double X, Y, vX, vY, Size;
+        protected int Damage;
+
+        protected SpaceObject(double x, double y, int size)
+        {
+            X = x;
+            Y = y;
+            Size = size;
+        }
 
         public double GetX() => X;
         public double GetY() => Y;
-        public double GetSize() => size;
+        public double GetSize() => Size;
         public double GetVelocityX() => vX;
         public double GetVelocityY() => vY;
 
@@ -34,7 +42,7 @@ namespace ConsoleApp5
             return false; // Platzhalter
         }
         
-        public void Draw()
+        public virtual void Draw()
         {
         
         }
